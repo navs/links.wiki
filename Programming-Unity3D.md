@@ -14,6 +14,8 @@ Unity3D
 
 
 ----
+
+- Library 빌드하기
 ```
 "C:\Program Files\Unity\Editor\Data\Mono\bin\mono.exe" "C:\Program Files\Unity\Editor\Data\Mono\lib\mono\2.0\gmcs.exe" C:\p4work\mx_client\MX_ClientLT\Assets\Plugins\MXLog\Logger\MXLog.cs -r:"C:\Program Files\Unity\Editor\Data\Managed\UnityEngine.dll" -target:library -out:MXLog.dll
 ```
