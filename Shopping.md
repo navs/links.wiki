@@ -4,7 +4,7 @@
 - [닭가슴살/쿠팡](https://www.coupang.com/vp/products/67696927?itemId=226292091&vendorItemId=3550137817&q=%EC%88%98%EB%B9%84%EB%93%9C+%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4&itemsCount=36&searchId=ccb7263368884b2084602e416a62e197&rank=11&isAddedCart=)
 
 ---
-
+- [젤다의전설아미보/Gmarket/37300](http://item.gmarket.co.kr/Item?goodscode=1674526604&jaehuid=200010772&fbclid=IwAR38t6hlG_G4lWSet_20Wzx4knKgHE8R_dA-4ZjuunnS6LFnRRQrcOoImZU)
 - [작은 크로스백/11st](http://soho.11st.co.kr/product/SellerProductDetail.tmall?method=getSellerProductDetail&prdNo=2298964391&xzone=order^list&xfrom=order^list)
 - [라벨프린터/amazon](https://www.amazon.com/dp/B0716JGS22/?smid=ATVPDKIKX0DER&psc=1&_encoding=UTF8&tag=clien04-20&linkCode=ur2&linkId=4ef926e41eaa57b3dcfc48b2660f5024&camp=1789&creative=9325&pldnSite=1)
 - [휴대폰거치대/amazon](https://www.amazon.com/gp/product/B01M4NOUMB/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
