@@ -8,5 +8,8 @@
 ---
 - [독립성Independent 과 비상관성Uncorrelated](https://teamdable.github.io/techblog/Independent-and-Uncorrelated?fbclid=IwAR0u2h38hV6PfrGEzVkHapKRqe-uOoAidLfYx6WKPCMfK6JYvD6n8jRvMRE)
 
-
-
+***
+## Audio processing
+- WarNik Chow oppenheim의 signal processing / dsp 
+- quatieri의 speech signal processing 
+- 
