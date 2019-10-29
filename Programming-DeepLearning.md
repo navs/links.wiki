@@ -9,6 +9,9 @@
 - [감정연기와 외국어가 가능한 인공지능 성우 deview.kr](https://deview.kr/2019/schedule/277)
 - [노래하는 인공지능](https://www.techno-speech.com/news-20181214a-en) [논문](https://arxiv.org/abs/1910.11690)
 
+## Tensorflow
+[CUDNN_STATUS_INTERNAL_ERROR 에러](http://tuxvoid.blogspot.com/2017/08/tensorflow-could-not-create-cudnn.html)
+
 ## Audio processing
 - WarNik Chow oppenheim의 signal processing / dsp 
 - quatieri의 speech signal processing 
