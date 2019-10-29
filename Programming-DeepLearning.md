@@ -8,7 +8,7 @@
 - [딥러닝을 이용한 음악생성](http://www-desir.lip6.fr/~briot/cours/unirio2/?fbclid=IwAR1i7XdCqpoa2v8oqll2xmQ7B30YZlD9Y4ImpXeCphkTQD2PSG3NtQaNfMI)
 
 ## Voice Synthesis 
-- [FastSpeech](https://github.com/xcmyz/FastSpeech)
+- [FastSpeech](https://github.com/xcmyz/FastSpeech) [♬](https://speechresearch.github.io/fastspeech/)
 - [TransformerTTS SoobinSeo](https://github.com/soobinseo/Transformer-TTS)
 - [DeepVoice3_pytorch](https://github.com/r9y9/deepvoice3_pytorch)
 - [감정연기와 외국어가 가능한 인공지능 성우 deview.kr](https://deview.kr/2019/schedule/277)
