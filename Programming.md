@@ -12,3 +12,4 @@
 - [GameServer](Programming-GameServer)
 - [Rust](Programming-Rust)
 - [UI](Programming-UI)
+- [Embedded](Programming-Embedded)
