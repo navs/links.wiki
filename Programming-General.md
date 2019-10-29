@@ -10,3 +10,7 @@
   - [2019해설1](https://tech.kakao.com/2018/09/21/kakao-blind-recruitment-for2019-round-1/)
   - [2019해설2](https://tech.kakao.com/2018/10/23/kakao-blind-recruitment-round-2/)
 - [엘리베이터 사가](http://play.elevatorsaga.com/)
+
+## Articles
+- [구글코드가이드 리뷰(번역)](https://soojin.ro/review/?fbclid=IwAR1r82WtUXrYRkX-OM8YlLKrwRcUf5nvD9OCyqz7ZInve-obirq_QiZJ2Ek)
+- [컴퓨터 공학에 접근하는 방법](https://imasoftwareengineer.tistory.com/m/56)
