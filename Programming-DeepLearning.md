@@ -28,6 +28,8 @@
 ## Audio processing
 - WarNik Chow oppenheim의 signal processing / dsp [Link](https://www.facebook.com/groups/soundly/permalink/1234522936713037/?hc_location=ufi)
 - quatieri의 speech signal processing 
+- [MelFrequencyCepstralCoefficient](https://m.blog.naver.com/mylogic/220988857132)
+- [푸리에변환과스펙트럼](https://datascienceschool.net/view-notebook/691326b7f88644f79ec7ddc9f27f84ec/)
 
 ## Mathematics & Programming
 - [인공지능을 위한 선형대수](https://www.edwith.org/linearalgebra4ai/joinLectures/14072?fbclid=IwAR1_5dJ_1Axr6ArBAdiHRUp96UJP7DRCf-uPosXPrIKNddU7qM7IXqdayKc)
