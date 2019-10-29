@@ -32,6 +32,7 @@
 - [푸리에변환과스펙트럼](https://datascienceschool.net/view-notebook/691326b7f88644f79ec7ddc9f27f84ec/)
 
 ## Mathematics & Programming
+- [머신러닝 관련 통계 추론 체크리스트](https://orill.tistory.com/11?fbclid=IwAR3MK2c0tVYoMVcIs-ka1voqjL79L22ikPODgBrnqMUdCfBieiUdy9_THKg)
 - [인공지능을 위한 선형대수](https://www.edwith.org/linearalgebra4ai/joinLectures/14072?fbclid=IwAR1_5dJ_1Axr6ArBAdiHRUp96UJP7DRCf-uPosXPrIKNddU7qM7IXqdayKc)
 - [MIT Courseware / 확률통계](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/?fbclid=IwAR3pecNGb7Q2s3PrIJlVrMeCtKsT0lv9qtK6kWV3fv4FXrqabdN5lAvitZw) [선형대수](https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/?fbclid=IwAR1weCuID5MmiIQ2eALLROi9JMxkYo6-M2tNtUA9KHB4w7H6V5CLLx0Pmtg)
 - [독립성Independent 과 비상관성Uncorrelated](https://teamdable.github.io/techblog/Independent-and-Uncorrelated?fbclid=IwAR0u2h38hV6PfrGEzVkHapKRqe-uOoAidLfYx6WKPCMfK6JYvD6n8jRvMRE)
