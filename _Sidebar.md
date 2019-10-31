@@ -3,5 +3,5 @@
 - [여행](Trip)
 - [수학](Math)
 ---
-- [C++](Programming-C++)
+- [C++](Programming-C)
 - [DeepLearning](Programming-DeepLearning)
