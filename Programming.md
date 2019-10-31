@@ -1,7 +1,7 @@
 # Programming
 
 - [General](Programming-General)
-- [C++](Programming-C++)
+- [C++](Programming-C)
 - [Unity3D](Programming-Unity3D)
 - [DeepLearning](Programming-DeepLearning)
 - [Web](Programming-Web)
