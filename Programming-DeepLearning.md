@@ -11,6 +11,9 @@
 - [Audio samples from "Semi-Supervised Training for Improving Data Efficiency in End-to-End Speech Synthesis"](https://google.github.io/tacotron/publications/semisupervised/index.html)
 - [Maximizing Mutual Information for Tacotron](https://arxiv.org/abs/1909.01145?fbclid=IwAR1lyfjolNaJUhvWWAb5ZHL7fUABzoBk4zrIgwtkEuUZIFUYqWtbZ9JNtPg)
 
+## Data
+- [공공 인공지능 오픈 API DATA 서비스포털](http://aiopen.etri.re.kr/)
+
 ## Study
 - [딥러닝 개요 PPT](https://drive.google.com/file/d/1mWZjKHXFCJxsmL2f_SQcI26z283hBHEC/view?fbclid=IwAR3rgPHvvIhwm5WslIoX-sQGz_nLVqfCOkVf7xcWcvVmgGckY5ebG0VAk_c)
 - [딥러닝으로 오디오 만나보기 PPT](https://docs.google.com/presentation/d/1SsesME3qtCvvJy6yqW1EOXPC0Rc-vwb0OmS4QXi_cao/edit?fbclid=IwAR2toFxpShuQtTpvYMNxlLzmARiYrePaWBE-fRkNCkA39fT-AqWudOIZE4k#slide=id.g5cf03feef5_0_860)
