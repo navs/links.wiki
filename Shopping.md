@@ -13,6 +13,7 @@
 - [흙마늘](http://nhsfood.co.kr/product/%EB%82%A8%ED%95%B4%EC%84%AC-%ED%86%B5%ED%9D%91%EB%A7%88%EB%8A%98-1kg/30/category/24/)
 - 구글홈미니(무료)
 - 3900X ,X470 Aorus Ultra Gaminig, DDR4-PC4-21300 16GB, SF-850F14HG LeadexIII Gold(ATX/850W), LeGrandMACHO RT(쿨러), 3RSYS L900 미들타워
+- iPad 7th 128GB Cellular (silver)
 - 책
   - C++ 최적화 - 최고 성능을 구현하는 10가지 검증된 기법 
   - 만화로배우는 공룡의 생태
