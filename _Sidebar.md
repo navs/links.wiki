@@ -5,3 +5,4 @@
 ---
 - [C++](Programming-C)
 - [DeepLearning](Programming-DeepLearning)
+- [Algorithms](Programming-Algorithms)
