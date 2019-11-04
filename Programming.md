@@ -4,6 +4,7 @@
 - [C++](Programming-C)
 - [Unity3D](Programming-Unity3D)
 - [DeepLearning](Programming-DeepLearning)
+- [Algorithms](Programming-Algorithms)
 - [Python](Programming-Python)
 - [Web](Programming-Web)
 - [Linux](Programming-Linux)
