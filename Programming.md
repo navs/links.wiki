@@ -6,6 +6,7 @@
 - [Android](Programming-Android)
 - [DeepLearning](Programming-DeepLearning)
 - [Algorithms](Programming-Algorithms)
+- [Tools](Programming-Tools)
 - [Python](Programming-Python)
 - [Web](Programming-Web)
 - [Linux](Programming-Linux)
