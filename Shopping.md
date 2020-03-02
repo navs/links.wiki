@@ -6,6 +6,7 @@
 - [닭가슴살/쿠팡](https://www.coupang.com/vp/products/67696927?itemId=226292091&vendorItemId=3550137817&q=%EC%88%98%EB%B9%84%EB%93%9C+%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4&itemsCount=36&searchId=ccb7263368884b2084602e416a62e197&rank=11&isAddedCart=)
 
 ## 2020
+- [iPhone 11 128G](https://www.apple.com/kr/iphone-11/)
 - [Zotac RTX2060 super](https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=584182&BigDivNo=4&MediumDivNo=1016&DivNo=2043)
 - [AmazonBasics 마운팅 암](https://www.amazon.com/-/ko/dp/B00MIBN16O/ref=sr_1_3?keywords=AmazonBasics+Arm+Mount+for+Monitor&qid=1581435751&s=electronics&sr=1-3)
 - [계량컵/위메프](https://front.wemakeprice.com/product/100360979)
