@@ -3,6 +3,9 @@
 ## 
 
 ## Now
+- Fork Licence 1 user ( 3machines) $49.99
+- Logitech MX Anywhere 2S 
+
 - [닭가슴살/쿠팡](https://www.coupang.com/vp/products/67696927?itemId=226292091&vendorItemId=3550137817&q=%EC%88%98%EB%B9%84%EB%93%9C+%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4&itemsCount=36&searchId=ccb7263368884b2084602e416a62e197&rank=11&isAddedCart=)
 
 ## 2020
