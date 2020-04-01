@@ -4,11 +4,12 @@
 
 ## Now
 - Fork Licence 1 user ( 3machines) $49.99
-- Logitech MX Anywhere 2S 
 
 - [닭가슴살/쿠팡](https://www.coupang.com/vp/products/67696927?itemId=226292091&vendorItemId=3550137817&q=%EC%88%98%EB%B9%84%EB%93%9C+%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4&itemsCount=36&searchId=ccb7263368884b2084602e416a62e197&rank=11&isAddedCart=)
 
 ## 2020
+- [Logitech MX Anywhere 2S](http://www.compuzone.co.kr/product/product_detail.htm?ProductNo=416957&BigDivNo=8&MediumDivNo=1345&DivNo=3473)
+- [크로스오버 27UR3 UHD 리얼 4K HDR](http://www.compuzone.co.kr/product/product_detail.htm?ProductNo=605861&BigDivNo=5&MediumDivNo=1219&DivNo=3016)
 - [무선광마우스 M170 레드, 로지텍 ](https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=358397&opt_chk=Y)
 - [USB 3.0 Hub 4port 무전원](https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=442727&opt_chk=Y)
 - [iPhone 11 128G](https://www.apple.com/kr/iphone-11/)
