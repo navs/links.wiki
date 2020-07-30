@@ -7,6 +7,7 @@
 - [양도주가 별산막걸리](https://smartstore.naver.com/yangjudoga/products/4714123125?NaPm=)
 
 ## 2020
+- [벽시계(쿠팡)](https://www.coupang.com/vp/products/108125316?vendorItemId=3834303453&isAddedCart=)
 - [풋스툴](http://www.11st.co.kr/product/SellerProductDetail.tmall?method=getSellerProductDetail&prdNo=2854741193&trTypeCd=21&trCtgrNo=585021)
 - [블루투스 키보드, NETmate NM-KN203B](http://www.compuzone.co.kr/product/product_detail.htm?ProductNo=453428&BigDivNo=8&MediumDivNo=1018&DivNo=3460)
 - [로지텍 K780](http://www.11st.co.kr/product/SellerProductDetail.tmall?method=getSellerProductDetail&prdNo=1903255898&service_id=pcdn&utm_term=&utm_campaign=%B4%D9%B3%AA%BF%CDpc_%B0%A1%B0%DD%BA%F1%B1%B3%B1%E2%BA%BB&utm_source=%B4%D9%B3%AA%BF%CD_PC_PCS&utm_medium=%B0%A1%B0%DD%BA%F1%B1%B3)
